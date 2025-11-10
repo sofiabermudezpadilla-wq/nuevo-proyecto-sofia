@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contacto - Tropico Cañas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">Tropico Cañas</div>
+
+  <nav class="navbar">
+    <a href="index.html">Inicio</a>
+    <a href="catalogo.html">Catálogo</a>
+    <a href="acerca.html">Acerca de</a>
+    <a href="contacto.html" class="active">Contacto</a>
+  </nav>
+</header>
+
+<main class="main">
+  <section class="contact-section">
+    <h1>Contáctanos</h1>
+    <p>¿Tienes dudas o quieres hacer un pedido especial? Escríbenos, ¡te responderemos lo antes posible!</p>
+
+    <div class="contact-container">
+      <!-- Formulario -->
+      <form id="contactForm" class="contact-form">
+        <label for="name">Nombre</label>
+        <input type="text" id="name" name="name" placeholder="Tu nombre" required>
+
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required>
+
+        <label for="message">Mensaje</label>
+        <textarea id="message" name="message" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+
+        <button type="submit" class="btn primary">Enviar</button>
+      </form>
+
+      <!-- Datos de contacto -->
+      <div class="contact-info">
+        <h2>Información</h2>
+        <p><strong>Teléfono:</strong> +506 8888-8888</p>
+        <p><strong>Correo:</strong> info@tropicocanas.com</p>
+        <p><strong>Dirección:</strong> Cañas, Guanacaste, Costa Rica</p>
+
+        <h3>Síguenos</h3>
+        <p>
+          <a href="#">Facebook</a> | 
+          <a href="#">Instagram</a> | 
+          <a href="#">WhatsApp</a>
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>© <span id="year"></span> Tropico Cañas</p>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Manejo simple de formulario
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    alert('¡Gracias por tu mensaje! Te responderemos pronto.');
+    this.reset();
+  });
+</script>
+</body>
+</html>
